@@ -114,9 +114,9 @@ class _FavoritesViewState extends State<FavoritesView> {
                                 ),
                               ),
                               Positioned(
-                                top: 12,
-                                right: 12,
-                                child: _RankBadge(position: rank),
+                                  top: 5,
+                                  left: 5,
+                                  child: _RankBadge(position: rank),
                               ),
                             ],
                           ),

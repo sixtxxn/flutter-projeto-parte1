@@ -17,7 +17,31 @@ class HomeView extends StatelessWidget {
 
     return Scaffold(
       appBar: AppBar(
-        title: const Text('ChefBook'),
+        title: RichText(
+          text: TextSpan(
+            children: [
+              TextSpan(
+                text: 'Queimou? ',
+                style: TextStyle(
+                  fontSize: 20,
+                  fontWeight: FontWeight.w900,
+                  color: Theme.of(context).colorScheme.primary,
+                  letterSpacing: -0.5,
+                ),
+              ),
+              TextSpan(
+                text: 'Tenta de Novo',
+                style: TextStyle(
+                  fontSize: 16,
+                  fontWeight: FontWeight.w400,
+                  color: Theme.of(context).colorScheme.onSurface,
+                  letterSpacing: 0.5,
+                  fontStyle: FontStyle.italic,
+                ),
+              ),
+            ],
+          ),
+        ),
         actions: [
           IconButton(
             icon: const Icon(Icons.logout),

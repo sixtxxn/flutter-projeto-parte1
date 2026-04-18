@@ -89,7 +89,7 @@ class _LoginViewState extends State<LoginView> {
                   ),
                   const SizedBox(height: 16),
                   Text(
-                    'ChefBook',
+                    'Queimou? Tenta de Novo',
                     style: Theme.of(context)
                         .textTheme
                         .headlineMedium
